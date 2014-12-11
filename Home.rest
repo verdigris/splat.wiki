@@ -5,7 +5,7 @@ Benchmark summary
 
 Run on AMD Athlon(tm) II X2 250 Processor @ 3.0Ghz
 
-Reference times are for an arbitrary invariant basic operation, measured in seconds.  Each column is for a tagged build number and shows the coefficient relative to the reference time.
+Reference times are for an arbitrary invariant basic operation, measured in seconds.  Each row is for a tagged build number and shows the coefficients relative to the reference time.
 
 +---------+------+--------+--------+-----------+------------+--------+--------+
 | build   | Sine | Sine   | Square | Over-     | Ovt        | Spline | Spline |
