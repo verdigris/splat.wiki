@@ -8,7 +8,8 @@ Run on AMD Athlon(tm) II X2 250 Processor @ 3.0Ghz
 Reference times are for an arbitrary invariant basic operation, measured in seconds.  Each column is for a tagged build number and shows the coefficient relative to the reference time.
 
 +---------+------+--------+----------+--------+-----------+------------+--------+
-| build   | Sine | Signal | Triangle | Square | Overtones | Ovt signal | Spline |
+| build   | Sine | Sine   | Triangle | Square | Overtones | Ovt        | Spline |
+|         |      | signal |          |        |           | signals    |        |
 +=========+======+========+==========+========+===========+============+========+
 | 0014    | 5.85 | 9.53   | 2.40     | 2.90   | 12.81     | 45.91      | 797    |
 +---------+------+--------+----------+--------+-----------+------------+--------+
